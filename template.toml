@@ -1,11 +1,11 @@
 title = "Eddystone"
 author = "SiteMill"
 source = "https://github.com/carbonlifeforms/eddystone"
-release = "v1.0.1"
+release = "v1.1.0"
 order = 20
 tags = ["print"]
 screenshots = ["screenshots/home.jpg"]
 
 description = """
-A coastal weekly. The masthead, three sections, and a Saturday essay that is actually written.
+A coastal weekly for Porth Lynn. Harbour, town, and the Saturday piece.
 """

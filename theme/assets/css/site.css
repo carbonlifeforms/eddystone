@@ -100,10 +100,10 @@ main article h1, .piece h1 {
 
 .paper { padding: 0.6rem 1.4rem 2rem; }
 .paper .issue { text-align: center; font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; }
-.paper h1 { text-align: center; font-weight: 400; font-size: 4.6rem; letter-spacing: 0.08em; line-height: 0.85; margin: 0.1rem 0; text-transform: uppercase; }
+.paper h1 { text-align: center; font-weight: 400; font-size: 3.4rem; letter-spacing: 0.08em; line-height: 0.85; margin: 0.1rem 0; text-transform: uppercase; }
 .paper .rule { display: flex; justify-content: space-between; border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.25rem 0; margin: 0; }
 .paper .lead { margin: 0.5rem 0; }
-.paper .lead img { width: 100%; max-height: 180px; object-fit: cover; }
+.paper .lead img { width: 100%; height: 280px; object-fit: cover; display: block; }
 .paper .three { display: grid; grid-template-columns: 1fr 1fr 1.15fr; gap: 1.2rem; }
 .paper h2 { font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; border-bottom: 1px solid var(--ink); margin: 0 0 0.4rem; }
 .paper h3 { font-weight: 400; font-size: 1.35rem; line-height: 1.15; margin: 0.2rem 0; }
