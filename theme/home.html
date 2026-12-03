@@ -1,0 +1,41 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $posts := .Site.Plugins.posts.posts }}
+<section class="paper">
+  <header class="mast">
+    <p class="issue">{{ $home.issue }}</p>
+    <h1>{{ $home.name }}</h1>
+    <p class="rule"><span>{{ $home.line }}</span><span>{{ $home.price }}</span></p>
+  </header>
+  {{ with $home.hero }}
+  <figure class="lead"><img src="{{ .url }}" alt="{{ .alt }}"></figure>
+  {{ end }}
+  <div class="three">
+    <section>
+      <h2>Harbour</h2>
+      {{ range $posts }}{{ if eq .section "Harbour" }}
+      <article>
+        <h3><a href="{{ .url }}">{{ .title }}</a></h3>
+        <p>{{ .summary }}</p>
+      </article>
+      {{ end }}{{ end }}
+    </section>
+    <section>
+      <h2>Town</h2>
+      {{ range $posts }}{{ if eq .section "Town" }}
+      <article>
+        <h3><a href="{{ .url }}">{{ .title }}</a></h3>
+        <p>{{ .summary }}</p>
+      </article>
+      {{ end }}{{ end }}
+    </section>
+    <section>
+      <h2>Essay</h2>
+      {{ range $posts }}{{ if eq .section "Essay" }}
+      <article>
+        <h3><a href="{{ .url }}">{{ .title }}</a></h3>
+        <p>{{ .summary }}</p>
+      </article>
+      {{ end }}{{ end }}
+    </section>
+  </div>
+</section>

@@ -1,0 +1,54 @@
+{
+  "collections": {
+    "posts": [
+      {
+        "id": "fender",
+        "values": {
+          "title": "A new fender",
+          "slug": "a-new-fender",
+          "published_at": "2026-12-05T07:00:00Z",
+          "section": "Harbour",
+          "summary": "One of the boats has an orange fender. It is too bright, and it will fade.",
+          "body": "The boat second from the steps has a new fender. It is orange. By March it will be the colour of the others.\n\nBoth boats were in on Friday night. The tide left them early.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "steps",
+        "values": {
+          "title": "The steps",
+          "slug": "the-steps",
+          "published_at": "2026-12-05T07:10:00Z",
+          "section": "Town",
+          "summary": "A notice has gone up. The steps are open. They are uneven.",
+          "body": "The notice is nailed to the post at the top of the steps. It says the steps are open, and that they are uneven.\n\nThey have been uneven since the February storm. The rail is sound. Use the rail.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "bus",
+        "values": {
+          "title": "The Saturday bus",
+          "slug": "the-saturday-bus",
+          "published_at": "2026-12-05T07:20:00Z",
+          "section": "Town",
+          "summary": "It leaves late. It has done for years.",
+          "body": "The Saturday bus is timed for twenty past nine. It leaves when the driver has had a cup of tea, which is closer to half past.\n\nIf you are going inland, stand where you can see the bakery. He stops there first.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "light",
+        "values": {
+          "title": "The light on the bar",
+          "slug": "the-light-on-the-bar",
+          "published_at": "2026-12-05T06:00:00Z",
+          "section": "Essay",
+          "summary": "Saturday, and the harbour is the colour of a tin roof.",
+          "body": "The bar at the end of the quay has been shut since October. The windows are papered from the inside, and the paper has gone the colour of weak tea. People still walk down to it, because the walk is the point, and they turn around at the door.\n\nThis week the light sat on the water in a flat sheet, the way it does when the wind has somewhere else to be. Two boats were in. One of them had a new fender, orange, too bright for the rest of the harbour, and nobody had the heart to mention it.\n\nThe council has posted a notice about the steps. They are not closed. They are uneven, which they have been since the last storm and for a while before that. If you use them, use the rail.\n\nThe bakery on Strand Street opens at seven on Saturday and is finished by noon. If you are late, you are late. The bus is late too. It was late before the notice, and it will be late after.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

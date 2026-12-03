@@ -1,0 +1,17 @@
+{
+  "singletons": {
+    "home": {
+      "id": "singleton",
+      "values": {
+        "name": "Eddystone",
+        "line": "Porth Lynn",
+        "issue": "Vol. 4, No. 48, Saturday 5 December",
+        "price": "One pound",
+        "hero": {
+          "path": "media/6b/6bc58f5f6b4611807e9b4ebd41183f4e73cee7727a378f10b7d1c86841b99522.jpg",
+          "alt": "Two boats in a stone harbour at low tide."
+        }
+      }
+    }
+  }
+}
